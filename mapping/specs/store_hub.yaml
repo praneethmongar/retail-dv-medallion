@@ -1,0 +1,13 @@
+object: store_hub
+vault_type: hub
+description: The three physical shop locations.
+staging_table: stg_stores
+business_key:
+  fields: [store_code]
+hub_key: store_hub_key
+target_table: store_hub
+columns:
+  - {name: store_hub_key, type: hashkey}
+  - {name: store_code, type: string}
+  - {name: load_dts, type: timestamp}
+  - {name: record_source, type: string}

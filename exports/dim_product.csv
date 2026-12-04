@@ -1,0 +1,61 @@
+product_hub_key,product_code,category,subcategory,brand,size,color,gender_segment,season,cost_price,mrp,selling_price
+9e289f3c942e8450c86bb1eb7d61c1c0,K0041,kids,Frock,Trendz,2-4Y,Maroon,kids,winter,438,870,810
+ce394f5885f7d05154042dcf87bfa762,K0042,kids,Shorts,RegalCotton,10-12Y,Red,kids,summer,579,1180,1050
+1990564c0d704ba82880f53e0cd2632d,K0043,kids,Frock,UrbanThread,8-10Y,Green,kids,summer,554,1170,1060
+dec027dfc01d50772e33e03fc6186d1d,K0044,kids,Shorts,Trendz,6-8Y,Black,kids,winter,995,2130,1970
+d966e59c961779cea08e6765bb95aac2,K0045,kids,Frock,RegalCotton,10-12Y,Green,kids,winter,973,2350,2140
+f79be1bb955764caa446e37182f3f3d4,K0046,kids,Shirt,MilanoKids,8-10Y,Black,kids,festive,611,1300,1070
+a02d2d62e4741557f5d3b897bd0992db,K0047,kids,Shirt,SouthernLoom,4-6Y,Black,kids,all_season,470,860,710
+7b9e6187c6ff87fa27008f299f1c3474,K0048,kids,Shorts,CottonComfort,2-4Y,Black,kids,all_season,874,1830,1710
+2454e909c596fb381c303a4b3aa3b3c7,K0049,kids,Shorts,FestiveWeave,6-8Y,Navy,kids,all_season,819,1740,1650
+c80a4542ca8dc453399ce7c47cfc2ae5,K0050,kids,Ethnic Set,FestiveWeave,4-6Y,Beige,kids,festive,927,2010,1680
+8dad85dc948de0c1cb9bf81e8bda41a5,K0051,kids,Frock,MilanoKids,8-10Y,Beige,kids,summer,471,950,860
+2070d9cc3e076a97a5f36e07a9416cd6,K0052,kids,T-Shirt,RegalCotton,2-4Y,Navy,kids,winter,1429,2540,2310
+dbd55763f5b9503b6f3ff94e2667312f,K0053,kids,Shorts,MilanoKids,10-12Y,Maroon,kids,summer,1132,1860,1690
+3e288feeaa2ca89422b1d599177bb1d1,K0054,kids,Shorts,RegalCotton,6-8Y,Navy,kids,winter,1287,2490,2260
+e528176cea438eb5ebe3841d6f8928fe,K0055,kids,Shirt,UrbanThread,10-12Y,Beige,kids,festive,1110,2220,1930
+b0c52ff1f2c88591a58358a961e7bc8d,K0056,kids,T-Shirt,CottonComfort,8-10Y,Beige,kids,festive,1371,3070,2790
+e8c0973b9c1db22917b4c6f195af5535,K0057,kids,T-Shirt,SouthernLoom,4-6Y,Blue,kids,festive,1153,2230,2030
+7f10a61ca062529536690219bfcb7a95,K0058,kids,Ethnic Set,CottonComfort,6-8Y,Black,kids,winter,935,1550,1460
+f1faf8e375c18c905ac3e7a630820b0e,K0059,kids,Shirt,Classico,8-10Y,Mustard,kids,winter,299,490,460
+b2ebc94e4dd3d6ec1b622a0d2dfb2920,K0060,kids,T-Shirt,Trendz,2-4Y,Mustard,kids,winter,1261,2320,1950
+c666b86a055203ec9531e6dfa52079bd,M0001,men,Blazer,CottonComfort,M,Blue,men,summer,855,1380,1180
+3a37be1d4b49b95c5458b0df8442d77d,M0002,men,Kurta,CottonComfort,XXL,Beige,men,summer,2127,3440,2860
+c68bc0d98920a348f67ef2a59b6f3aee,M0003,men,Kurta,RegalCotton,M,Pink,men,festive,1213,2460,2240
+d3a3555afd7dd903bc37116aa4ed3d9f,M0004,men,Shirt,UrbanThread,M,Maroon,men,summer,1052,2210,2010
+bf4f161f7856539d75f30fbdc7889c2c,M0005,men,Shirt,FestiveWeave,S,Pink,men,summer,1955,3240,3010
+0fc296c1d7005a90f16c9cc53c61ee44,M0006,men,Jeans,MilanoKids,XXL,Black,men,summer,721,1390,1290
+d33ec14529b451a4e71f375eeed8b030,M0007,men,Shirt,CottonComfort,S,Mustard,men,festive,1332,2750,2610
+0768ddc747f00f81c3c22638522a5036,M0008,men,Jeans,FestiveWeave,S,Beige,men,winter,1893,3490,3170
+78dc91d132ffd6a96be8ea2a2af37fe6,M0009,men,Kurta,CottonComfort,L,Red,men,winter,1401,2500,2270
+17b0004e43d01062a0b02da649838a8e,M0010,men,Shirt,MilanoKids,M,Pink,men,all_season,1691,3110,2580
+0cdfbd251e3150f04e82a91542fb90be,M0011,men,Blazer,FestiveWeave,XXL,Mustard,men,all_season,2278,3840,3220
+2e05bdc6e04fdca46de20b6617ea2180,M0012,men,Trouser,SouthernLoom,S,Red,men,summer,1297,2920,2650
+fefb73116473e20b4fc9f18c91f54731,M0013,men,T-Shirt,Classico,XL,Mustard,men,all_season,1054,2190,1920
+70244f62ae4e79f070ed409f86e63b7f,M0014,men,Kurta,Trendz,S,Navy,men,festive,1428,3120,2910
+3058532442595021e1aca8ac817fafac,M0015,men,Blazer,SouthernLoom,S,White,men,winter,1792,2990,2620
+ddc6ead491299e2543323cf308fb0506,M0016,men,Kurta,CottonComfort,M,Maroon,men,winter,834,1850,1680
+6335231cc71d65e877ba5e22964522f3,M0017,men,Kurta,Classico,L,White,men,winter,401,790,700
+be228336e7ac20f31f3c607865557592,M0018,men,Shirt,Classico,XL,Blue,men,winter,1385,2950,2780
+e6f2a2a3f2061280894a133044e108ac,M0019,men,T-Shirt,RegalCotton,M,Navy,men,winter,2345,5080,4270
+3b2038c23ea4432fb8e7cabf5d700109,M0020,men,Blazer,MilanoKids,XL,Navy,men,all_season,1675,3080,2790
+d14bc2099ef5f6b37cdbf695d6bf0189,W0021,women,Saree,CottonComfort,XL,Black,women,summer,1364,2370,2050
+f7a0604ad48d8efad7011cc9387b857a,W0022,women,Saree,Trendz,M,Blue,women,winter,3248,6430,5460
+48e228913fdbf147c8f062d1ac0ef39a,W0023,women,Salwar Suit,SouthernLoom,S,Pink,women,all_season,3089,5840,5200
+e23034c588c49cd11314adb7b5406447,W0024,women,Kurti,RegalCotton,L,Pink,women,summer,735,1220,1070
+29513e70e0e0f831512c017ac4a6812c,W0025,women,Blouse,RegalCotton,M,Blue,women,winter,3025,6630,5520
+86d19494d3cd48afde0b48ad7948f2e5,W0026,women,Kurti,UrbanThread,M,Pink,women,winter,1128,2170,1820
+0c864a02736cc3d9b93a62d9c3410d0f,W0027,women,Saree,Classico,Free Size,Navy,women,summer,2164,4510,4200
+eb5341a2cddef3c6b79fd429faf149f6,W0028,women,Saree,SouthernLoom,L,Black,women,all_season,3435,7250,6100
+195a2ccc7ee3f8fa74bb22a0f67c9ca4,W0029,women,Saree,FestiveWeave,L,White,women,all_season,1023,1870,1770
+00e6c0f0b0902cbeb12f335019c80816,W0030,women,Blouse,SouthernLoom,S,Black,women,festive,3341,8090,7350
+66e1cbbb135c0c97a2e09f35617e6b2e,W0031,women,Kurti,MilanoKids,Free Size,Red,women,all_season,588,1150,1020
+8d839e89b478519a7778c6f9dba55487,W0032,women,Top,Classico,S,Blue,women,summer,2524,4280,4040
+acd3acf4de848a0d551c389662692772,W0033,women,Blouse,CottonComfort,XL,Beige,women,summer,1312,2420,2280
+db0cd98e1dc3f01230149afc2878c3f5,W0034,women,Top,MilanoKids,M,Black,women,festive,684,1400,1270
+581829ef884bee2e6d16ec6d88ed3da6,W0035,women,Kurti,FestiveWeave,L,Maroon,women,summer,1436,2640,2400
+a595c58e2914d41777e7357150a46791,W0036,women,Saree,Classico,Free Size,Navy,women,winter,2226,4880,4440
+caf3fb2632b05c5a02074e13d965c598,W0037,women,Top,Classico,S,Maroon,women,festive,1435,2410,2090
+d1cf9aa66915889ff19c28360aec324f,W0038,women,Kurti,Trendz,XL,White,women,summer,2143,4500,4100
+c543a6eded2a616065cf3d99ed26d3d5,W0039,women,Kurti,UrbanThread,M,White,women,winter,1432,2390,1990
+089d7a65b1c65f5d022d1938a957029d,W0040,women,Blouse,FestiveWeave,XL,Pink,women,festive,1753,3020,2730

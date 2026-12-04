@@ -1,0 +1,20 @@
+object: sale_line_sat
+vault_type: satellite
+parent_type: link
+parent: sale_line_link
+staging_table: stg_sales
+description: >
+  Line-level measures of a sale (quantity, price, discount). A link
+  satellite -- it hangs off sale_line_link, not off a single hub, which is
+  what every downstream sales/forecasting query actually reads from.
+hashdiff_fields: [qty, unit_price, discount_pct, line_amount]
+target_table: sale_line_sat
+columns:
+  - {name: sale_line_link_key, type: hashkey}
+  - {name: load_dts, type: timestamp}
+  - {name: hashdiff, type: hashkey}
+  - {name: qty, type: integer, source_field: qty}
+  - {name: unit_price, type: decimal, source_field: unit_price}
+  - {name: discount_pct, type: decimal, source_field: discount_pct}
+  - {name: line_amount, type: decimal, source_field: line_amount}
+  - {name: record_source, type: string}

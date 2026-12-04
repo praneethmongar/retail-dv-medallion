@@ -1,0 +1,11 @@
+section_hub_key,section_code,floor,department,section_name,store_hub_key,store_code,store_name,city,store_type
+616c1be7842a92b30e069e2abc632ba1,BLP-GF-KIDS,ground,kids,Kidswear,1238036b8a1d1ab17ac97e4056faa0b1,BLP,Sri Lakshmi Garments - Bellampally,Bellampally,standalone
+a53c5bb93f66660ca386703972d80ace,BLP-GF-MEN,ground,men,Menswear,1238036b8a1d1ab17ac97e4056faa0b1,BLP,Sri Lakshmi Garments - Bellampally,Bellampally,standalone
+a4dd2f116b602f7d80b064b37f467a91,BLP-GF-WOMEN,ground,women,Womenswear,1238036b8a1d1ab17ac97e4056faa0b1,BLP,Sri Lakshmi Garments - Bellampally,Bellampally,standalone
+ee9d11661383f27d0a01b90dd5d2cab5,ICH-FF-FESTIVE,first,women,Festive & Ethnic Wear,b6cf9bc36ee84bb2c76f8fae800b1dd8,ICH,Sri Lakshmi Textiles - Ichoda,Ichoda,multi_floor
+a404e284adab7f1e233e239243e281db,ICH-FF-KIDS,first,kids,Kidswear,b6cf9bc36ee84bb2c76f8fae800b1dd8,ICH,Sri Lakshmi Textiles - Ichoda,Ichoda,multi_floor
+57b38f181366e1fb22861bd997732e0e,ICH-GF-MEN,ground,men,Menswear,b6cf9bc36ee84bb2c76f8fae800b1dd8,ICH,Sri Lakshmi Textiles - Ichoda,Ichoda,multi_floor
+9b4e7c42117e3d1ed353ffe531309e42,ICH-GF-WOMEN,ground,women,Womenswear Daily Wear,b6cf9bc36ee84bb2c76f8fae800b1dd8,ICH,Sri Lakshmi Textiles - Ichoda,Ichoda,multi_floor
+b6d77f8c01c41a7447d6b52922539542,MCL-GF-KIDS,ground,kids,Kidswear,a31888ad92d65af05d694ced69d01c3a,MCL,Sri Lakshmi Fashions - Mancherial,Mancherial,standalone
+d0cb3ca6966f25cc87ea6a0bb6eed6c7,MCL-GF-MEN,ground,men,Menswear,a31888ad92d65af05d694ced69d01c3a,MCL,Sri Lakshmi Fashions - Mancherial,Mancherial,standalone
+67aabf3ccd53ea6cce4948c5a9475978,MCL-GF-WOMEN,ground,women,Womenswear,a31888ad92d65af05d694ced69d01c3a,MCL,Sri Lakshmi Fashions - Mancherial,Mancherial,standalone

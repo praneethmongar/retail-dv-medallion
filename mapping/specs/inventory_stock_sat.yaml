@@ -1,0 +1,23 @@
+object: inventory_stock_sat
+vault_type: satellite
+parent_type: link
+parent: stock_link
+staging_table: stg_inventory
+description: >
+  Weekly stock-on-hand snapshot per product+section (link satellite on
+  stock_link). Weekly, not daily, cadence is a deliberate demo-scale
+  simplification -- see docs/architecture.md.
+load_dts_field: as_of_date   # several snapshot dates land in one batch run,
+                             # so the row's own business date -- not the
+                             # run's processing timestamp -- is what makes
+                             # each snapshot a distinct point in history.
+hashdiff_fields: [qty_on_hand, reorder_level]
+target_table: inventory_stock_sat
+columns:
+  - {name: stock_link_key, type: hashkey}
+  - {name: load_dts, type: timestamp}
+  - {name: hashdiff, type: hashkey}
+  - {name: as_of_date, type: string, source_field: as_of_date}
+  - {name: qty_on_hand, type: integer, source_field: qty_on_hand}
+  - {name: reorder_level, type: integer, source_field: reorder_level}
+  - {name: record_source, type: string}

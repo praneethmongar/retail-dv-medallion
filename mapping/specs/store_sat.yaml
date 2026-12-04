@@ -1,0 +1,17 @@
+object: store_sat
+vault_type: satellite
+parent_type: hub
+parent: store_hub
+parent_key_field: store_code
+staging_table: stg_stores
+description: Descriptive store attributes.
+hashdiff_fields: [store_name, city, store_type]
+target_table: store_sat
+columns:
+  - {name: store_hub_key, type: hashkey}
+  - {name: load_dts, type: timestamp}
+  - {name: hashdiff, type: hashkey}
+  - {name: store_name, type: string, source_field: store_name}
+  - {name: city, type: string, source_field: city}
+  - {name: store_type, type: string, source_field: store_type, notes: "standalone | multi_floor"}
+  - {name: record_source, type: string}

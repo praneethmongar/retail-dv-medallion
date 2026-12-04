@@ -1,0 +1,16 @@
+object: supplier_sat
+vault_type: satellite
+parent_type: hub
+parent: supplier_hub
+parent_key_field: supplier_code
+staging_table: stg_suppliers
+description: Descriptive supplier attributes.
+hashdiff_fields: [supplier_name, city]
+target_table: supplier_sat
+columns:
+  - {name: supplier_hub_key, type: hashkey}
+  - {name: load_dts, type: timestamp}
+  - {name: hashdiff, type: hashkey}
+  - {name: supplier_name, type: string, source_field: supplier_name}
+  - {name: city, type: string, source_field: city}
+  - {name: record_source, type: string}

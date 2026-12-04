@@ -1,0 +1,17 @@
+object: product_price_sat
+vault_type: satellite
+parent_type: hub
+parent: product_hub
+parent_key_field: product_code
+staging_table: stg_products
+description: Cost and selling price history for a SKU.
+hashdiff_fields: [cost_price, mrp, selling_price]
+target_table: product_price_sat
+columns:
+  - {name: product_hub_key, type: hashkey}
+  - {name: load_dts, type: timestamp}
+  - {name: hashdiff, type: hashkey}
+  - {name: cost_price, type: decimal, source_field: cost_price}
+  - {name: mrp, type: decimal, source_field: mrp}
+  - {name: selling_price, type: decimal, source_field: selling_price}
+  - {name: record_source, type: string}

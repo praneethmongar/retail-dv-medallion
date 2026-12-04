@@ -1,0 +1,19 @@
+object: purchase_line_link
+vault_type: link
+description: One stock-replenishment line -- ties a PO to a product, supplier and the receiving section.
+staging_table: stg_purchases
+link_key: purchase_line_link_key
+hub_refs:
+  - {hub: purchase_hub, field: po_no}
+  - {hub: product_hub, field: product_code}
+  - {hub: supplier_hub, field: supplier_code}
+  - {hub: section_hub, field: section_code}
+target_table: purchase_line_link
+columns:
+  - {name: purchase_line_link_key, type: hashkey}
+  - {name: purchase_hub_key, type: hashkey, fk: true}
+  - {name: product_hub_key, type: hashkey, fk: true}
+  - {name: supplier_hub_key, type: hashkey, fk: true}
+  - {name: section_hub_key, type: hashkey, fk: true}
+  - {name: load_dts, type: timestamp}
+  - {name: record_source, type: string}

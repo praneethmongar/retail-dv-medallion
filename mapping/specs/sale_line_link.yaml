@@ -1,0 +1,19 @@
+object: sale_line_link
+vault_type: link
+description: One sold line item -- ties an invoice to a product, the section it was sold from, and the customer.
+staging_table: stg_sales
+link_key: sale_line_link_key
+hub_refs:
+  - {hub: sale_hub, field: invoice_no}
+  - {hub: product_hub, field: product_code}
+  - {hub: section_hub, field: section_code}
+  - {hub: customer_hub, field: customer_code}
+target_table: sale_line_link
+columns:
+  - {name: sale_line_link_key, type: hashkey}
+  - {name: sale_hub_key, type: hashkey, fk: true}
+  - {name: product_hub_key, type: hashkey, fk: true}
+  - {name: section_hub_key, type: hashkey, fk: true}
+  - {name: customer_hub_key, type: hashkey, fk: true}
+  - {name: load_dts, type: timestamp}
+  - {name: record_source, type: string}

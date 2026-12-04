@@ -1,0 +1,11 @@
+section_code,store_code,floor,department,section_name
+BLP-GF-MEN,BLP,ground,men,Menswear
+BLP-GF-WOMEN,BLP,ground,women,Womenswear
+BLP-GF-KIDS,BLP,ground,kids,Kidswear
+MCL-GF-MEN,MCL,ground,men,Menswear
+MCL-GF-WOMEN,MCL,ground,women,Womenswear
+MCL-GF-KIDS,MCL,ground,kids,Kidswear
+ICH-GF-MEN,ICH,ground,men,Menswear
+ICH-GF-WOMEN,ICH,ground,women,Womenswear Daily Wear
+ICH-FF-KIDS,ICH,first,kids,Kidswear
+ICH-FF-FESTIVE,ICH,first,women,Festive & Ethnic Wear

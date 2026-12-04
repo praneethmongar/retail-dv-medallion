@@ -1,0 +1,23 @@
+object: product_attribute_sat
+vault_type: satellite
+parent_type: hub
+parent: product_hub
+parent_key_field: product_code
+staging_table: stg_products
+description: >
+  Slow-changing descriptive attributes of a SKU, split from price (which
+  changes far more often) so a price revision doesn't churn this satellite.
+hashdiff_fields: [category, subcategory, brand, size, color, gender_segment, season]
+target_table: product_attribute_sat
+columns:
+  - {name: product_hub_key, type: hashkey}
+  - {name: load_dts, type: timestamp}
+  - {name: hashdiff, type: hashkey}
+  - {name: category, type: string, source_field: category, notes: "men | women | kids"}
+  - {name: subcategory, type: string, source_field: subcategory, notes: "shirt | trouser | kurta | saree | frock | ..."}
+  - {name: brand, type: string, source_field: brand}
+  - {name: size, type: string, source_field: size}
+  - {name: color, type: string, source_field: color}
+  - {name: gender_segment, type: string, source_field: gender_segment}
+  - {name: season, type: string, source_field: season, notes: "summer | winter | festive | all_season"}
+  - {name: record_source, type: string}

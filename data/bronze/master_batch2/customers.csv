@@ -1,0 +1,7 @@
+customer_code,customer_name,customer_type,city
+WALKIN,Walk-in Retail Customer,retail_walkin,various
+WC01,Venkatesh Readymades (Asifabad),wholesale,Asifabad
+WC02,New Bharat Garments (Mandamarri),wholesale,Mandamarri
+WC03,Siri Boutique (Luxettipet),wholesale,Luxettipet
+WC04,Durga Tailors Supply (Jaipur Nagaram),wholesale,Jaipur Nagaram
+WC05,Sai Kids Corner (Chennur),wholesale,Chennur

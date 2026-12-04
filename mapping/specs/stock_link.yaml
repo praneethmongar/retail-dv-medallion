@@ -1,0 +1,15 @@
+object: stock_link
+vault_type: link
+description: Which section a product's stock is held in (one row per product+section ever stocked together).
+staging_table: stg_inventory
+link_key: stock_link_key
+hub_refs:
+  - {hub: product_hub, field: product_code}
+  - {hub: section_hub, field: section_code}
+target_table: stock_link
+columns:
+  - {name: stock_link_key, type: hashkey}
+  - {name: product_hub_key, type: hashkey, fk: true}
+  - {name: section_hub_key, type: hashkey, fk: true}
+  - {name: load_dts, type: timestamp}
+  - {name: record_source, type: string}

@@ -1,0 +1,16 @@
+object: purchase_line_sat
+vault_type: satellite
+parent_type: link
+parent: purchase_line_link
+staging_table: stg_purchases
+description: Measures of a stock-replenishment line (link satellite on purchase_line_link).
+hashdiff_fields: [qty, cost_price, purchase_date]
+target_table: purchase_line_sat
+columns:
+  - {name: purchase_line_link_key, type: hashkey}
+  - {name: load_dts, type: timestamp}
+  - {name: hashdiff, type: hashkey}
+  - {name: qty, type: integer, source_field: qty}
+  - {name: cost_price, type: decimal, source_field: cost_price}
+  - {name: purchase_date, type: string, source_field: purchase_date}
+  - {name: record_source, type: string}

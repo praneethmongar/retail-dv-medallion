@@ -1,0 +1,15 @@
+object: purchase_hub
+vault_type: hub
+description: >
+  One stock-replenishment purchase (one product line from one supplier,
+  received at one store). Business key is a store-prefixed PO number.
+staging_table: stg_purchases
+business_key:
+  fields: [po_no]
+hub_key: purchase_hub_key
+target_table: purchase_hub
+columns:
+  - {name: purchase_hub_key, type: hashkey}
+  - {name: po_no, type: string}
+  - {name: load_dts, type: timestamp}
+  - {name: record_source, type: string}

@@ -1,0 +1,15 @@
+object: section_store_link
+vault_type: link
+description: Which store each section/department/floor belongs to.
+staging_table: stg_sections
+link_key: section_store_link_key
+hub_refs:
+  - {hub: section_hub, field: section_code}
+  - {hub: store_hub, field: store_code}
+target_table: section_store_link
+columns:
+  - {name: section_store_link_key, type: hashkey}
+  - {name: section_hub_key, type: hashkey, fk: true}
+  - {name: store_hub_key, type: hashkey, fk: true}
+  - {name: load_dts, type: timestamp}
+  - {name: record_source, type: string}

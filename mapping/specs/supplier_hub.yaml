@@ -1,0 +1,13 @@
+object: supplier_hub
+vault_type: hub
+description: Wholesale garment suppliers the business purchases stock from.
+staging_table: stg_suppliers
+business_key:
+  fields: [supplier_code]
+hub_key: supplier_hub_key
+target_table: supplier_hub
+columns:
+  - {name: supplier_hub_key, type: hashkey}
+  - {name: supplier_code, type: string}
+  - {name: load_dts, type: timestamp}
+  - {name: record_source, type: string}

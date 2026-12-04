@@ -1,0 +1,18 @@
+object: sale_header_sat
+vault_type: satellite
+parent_type: hub
+parent: sale_hub
+parent_key_field: invoice_no
+staging_table: stg_sales
+description: Transaction-level attributes of a sale (one row per invoice, descriptive store_code included for query convenience).
+hashdiff_fields: [store_code, sale_date, channel, payment_mode]
+target_table: sale_header_sat
+columns:
+  - {name: sale_hub_key, type: hashkey}
+  - {name: load_dts, type: timestamp}
+  - {name: hashdiff, type: hashkey}
+  - {name: store_code, type: string, source_field: store_code}
+  - {name: sale_date, type: string, source_field: sale_date}
+  - {name: channel, type: string, source_field: channel, notes: "retail | wholesale"}
+  - {name: payment_mode, type: string, source_field: payment_mode, notes: "cash | upi | card | credit"}
+  - {name: record_source, type: string}

@@ -1,0 +1,17 @@
+object: section_sat
+vault_type: satellite
+parent_type: hub
+parent: section_hub
+parent_key_field: section_code
+staging_table: stg_sections
+description: Descriptive section/department/floor attributes.
+hashdiff_fields: [floor, department, section_name]
+target_table: section_sat
+columns:
+  - {name: section_hub_key, type: hashkey}
+  - {name: load_dts, type: timestamp}
+  - {name: hashdiff, type: hashkey}
+  - {name: floor, type: string, source_field: floor, notes: "ground | first"}
+  - {name: department, type: string, source_field: department, notes: "men | women | kids"}
+  - {name: section_name, type: string, source_field: section_name}
+  - {name: record_source, type: string}

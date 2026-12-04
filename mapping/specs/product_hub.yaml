@@ -1,0 +1,13 @@
+object: product_hub
+vault_type: hub
+description: Master catalog of SKUs sold across all three stores.
+staging_table: stg_products
+business_key:
+  fields: [product_code]
+hub_key: product_hub_key
+target_table: product_hub
+columns:
+  - {name: product_hub_key, type: hashkey}
+  - {name: product_code, type: string}
+  - {name: load_dts, type: timestamp}
+  - {name: record_source, type: string}

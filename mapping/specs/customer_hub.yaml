@@ -1,0 +1,16 @@
+object: customer_hub
+vault_type: hub
+description: >
+  Named accounts: wholesale buyers (other shops/tailors buying in bulk) plus
+  one synthetic WALKIN account representing untracked retail footfall, so
+  every sale line always resolves to a customer without a nullable key.
+staging_table: stg_customers
+business_key:
+  fields: [customer_code]
+hub_key: customer_hub_key
+target_table: customer_hub
+columns:
+  - {name: customer_hub_key, type: hashkey}
+  - {name: customer_code, type: string}
+  - {name: load_dts, type: timestamp}
+  - {name: record_source, type: string}

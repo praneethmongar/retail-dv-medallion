@@ -1,0 +1,17 @@
+object: section_hub
+vault_type: hub
+description: >
+  A sellable department within a store (e.g. ground-floor menswear).
+  Every store has at least one section per department; Ichoda (the
+  two-storey location) additionally varies by floor, which is why section
+  is modeled as its own hub rather than an attribute of store.
+staging_table: stg_sections
+business_key:
+  fields: [section_code]
+hub_key: section_hub_key
+target_table: section_hub
+columns:
+  - {name: section_hub_key, type: hashkey}
+  - {name: section_code, type: string}
+  - {name: load_dts, type: timestamp}
+  - {name: record_source, type: string}

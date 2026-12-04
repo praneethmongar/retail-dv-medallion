@@ -1,0 +1,16 @@
+object: sale_hub
+vault_type: hub
+description: >
+  One sale transaction (invoice). Business key is store-prefixed
+  (e.g. BLP-00001842) so invoice numbers from the three independent
+  POS systems can never collide.
+staging_table: stg_sales
+business_key:
+  fields: [invoice_no]
+hub_key: sale_hub_key
+target_table: sale_hub
+columns:
+  - {name: sale_hub_key, type: hashkey}
+  - {name: invoice_no, type: string}
+  - {name: load_dts, type: timestamp}
+  - {name: record_source, type: string}

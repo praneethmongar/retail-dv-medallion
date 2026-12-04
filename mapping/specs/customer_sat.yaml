@@ -1,0 +1,17 @@
+object: customer_sat
+vault_type: satellite
+parent_type: hub
+parent: customer_hub
+parent_key_field: customer_code
+staging_table: stg_customers
+description: Descriptive customer attributes (wholesale accounts + the WALKIN retail placeholder).
+hashdiff_fields: [customer_name, customer_type, city]
+target_table: customer_sat
+columns:
+  - {name: customer_hub_key, type: hashkey}
+  - {name: load_dts, type: timestamp}
+  - {name: hashdiff, type: hashkey}
+  - {name: customer_name, type: string, source_field: customer_name}
+  - {name: customer_type, type: string, source_field: customer_type, notes: "wholesale | retail_walkin"}
+  - {name: city, type: string, source_field: city}
+  - {name: record_source, type: string}
